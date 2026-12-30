@@ -56,18 +56,18 @@
 
 let
   pname = "claude-desktop";
-  version = "20.3155.2";
+  version = "20.10192.1";
 
   # Anthropic's apt pool: https://downloads.claude.ai/claude-desktop/apt/stable
   # Hashes come from dists/stable/main/binary-<arch>/Packages.
   srcs = {
     x86_64-linux = fetchurl {
       url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_${version}_amd64.deb";
-      hash = "sha256:e99991bef3885b50237c0abd65259d2c501f1d4f86638efc708320f0e9dbcdd0";
+      hash = "sha256:0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61";
     };
     aarch64-linux = fetchurl {
       url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_${version}_arm64.deb";
-      hash = "sha256:0f4e299dbffd9cec7bc96be3cdfdbe4f0576fa1e24559f30caa27ff7ddb3ce67";
+      hash = "sha256:742553fe4c8b27408a54ab02e5e0366e8a3e135188966396da9e48cf98f4273e";
     };
   };
 in
